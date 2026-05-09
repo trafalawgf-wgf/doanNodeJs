@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học ngay - Học Từ Vựng</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .flashcard {
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .flashcard:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+    <%- include('../partials/header') %>
+    
+    <main class="container mt-4">
+        <div class="row">
+            <div class="col-md-8 mx-auto">
+                <div class="card">
+                    <div class="card-header bg-info text-white text-center">
+                        <h3 class="mb-0">Học từ vựng</h3>
+                        <p class="mb-0 mt-2">Tiến độ: <span id="currentIndex">0</span> / <span id="totalCount">0</span></p>
+                        <div class="progress mt-2">
+                            <div id="studyProgress" class="progress-bar" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="card-body text-center" id="flashcardContent">
+                        <% if (flashcards.length === 0) { %>
+                            <div class="alert alert-info">Chưa có thẻ nào. Hãy tạo thẻ mới!</div>
+                            <a href="/flashcards/create" class="btn btn-primary">Tạo thẻ mới</a>
+                        <% } else { %>
+                            <div id="questionDisplay">
+                                <h4>Câu hỏi:</h4>
+                                <p class="lead" id="questionText"></p>
+                            </div>
+                            <div id="answerDisplay" style="display: none;">
+                                <h4>Đáp án:</h4>
+                                <p class="lead" id="answerText"></p>
+                            </div>
+                            <div class="mt-4">
+                                <button id="showAnswerBtn" class="btn btn-info btn-lg">Xem đáp án</button>
+                                <div id="reviewButtons" style="display: none;">
+                                    <button onclick="review(true)" class="btn btn-success btn-lg">Đúng ✓</button>
+                                    <button onclick="review(false)" class="btn btn-danger btn-lg">Sai ✗</button>
+                                </div>
+                            </div>
+                        <% } %>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <%- include('../partials/footer') %>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const flashcards = <%- JSON.stringify(flashcards) %>;
+        let currentIndex = 0;
+        let showingAnswer = false;
+        
+        function loadFlashcard() {
+            if (currentIndex >= flashcards.length) {
+                document.getElementById('flashcardContent').innerHTML = `
+                    <div class="alert alert-success">
+                        <h4>Chúc mừng!</h4>
+                        <p>Bạn đã học xong tất cả thẻ!</p>
+                        <a href="/flashcards" class="btn btn-primary">Quay lại</a>
+                    </div>
+                `;
+                return;
+            }
+            
+            const card = flashcards[currentIndex];
+            document.getElementById('questionText').innerHTML = card.question;
+            document.getElementById('answerText').innerHTML = card.answer;
+            document.getElementById('currentIndex').innerHTML = currentIndex + 1;
+            document.getElementById('totalCount').innerHTML = flashcards.length;
+            
+            const progress = (currentIndex / flashcards.length) * 100;
+            document.getElementById('studyProgress').style.width = progress + '%';
+            
+            document.getElementById('questionDisplay').style.display = 'block';
+            document.getElementById('answerDisplay').style.display = 'none';
+            document.getElementById('showAnswerBtn').style.display = 'inline-block';
+            document.getElementById('reviewButtons').style.display = 'none';
+            showingAnswer = false;
+        }
+        
+        function showAnswer() {
+            document.getElementById('questionDisplay').style.display = 'none';
+            document.getElementById('answerDisplay').style.display = 'block';
+            document.getElementById('showAnswerBtn').style.display = 'none';
+            document.getElementById('reviewButtons').style.display = 'inline-block';
+            showingAnswer = true;
+        }
+        
+        async function review(isCorrect) {
+            const card = flashcards[currentIndex];
+            
+            try {
+                const response = await fetch('/api/flashcards/' + card._id + '/review', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ isCorrect: isCorrect })
+                });
+                
+                if (response.ok) {
+                    currentIndex++;
+                    loadFlashcard();
+                } else {
+                    alert('Lỗi ghi nhận kết quả');
+                }
+            } catch (error) {
+                alert('Lỗi kết nối');
+            }
+        }
+        
+        if (flashcards.length > 0) {
+            loadFlashcard();
+            document.getElementById('showAnswerBtn').addEventListener('click', showAnswer);
+        }
+    </script>
+</body>
+</html>

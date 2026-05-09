@@ -1,0 +1,57 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="/"> Học Từ Vựng</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <% if (user) { %>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/flashcards">Thẻ của tôi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/study">Học ngay</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/flip">Lật thẻ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/quiz">Trắc nghiệm</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/vocabulary"> Thư viện</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/flashcards/create">+ Tạo mới</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link text-success">Xin chào, <%= user.username %>!</span>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="logout()">Đăng xuất</a>
+                    </li>
+                <% } else { %>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/login">Đăng nhập</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/register">Đăng ký</a>
+                    </li>
+                <% } %>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<script>
+async function logout() {
+    try {
+        const response = await fetch('/api/auth/logout', { method: 'POST' });
+        if (response.ok) window.location.href = '/';
+        else alert('Đăng xuất thất bại');
+    } catch (error) {
+        alert('Lỗi đăng xuất');
+    }
+}
+</script>

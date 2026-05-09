@@ -1,0 +1,73 @@
+<%- include('../layouts/main', { body: `
+<div class="row">
+    <div class="col-md-8 mx-auto">
+        <div class="card">
+            <div class="card-header bg-warning">
+                <h3 class="mb-0">Edit Flashcard</h3>
+            </div>
+            <div class="card-body">
+                <form id="editFlashcardForm">
+                    <div class="mb-3">
+                        <label for="question" class="form-label">Question</label>
+                        <textarea class="form-control" id="question" rows="3" required><%= flashcard.question %></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label for="answer" class="form-label">Answer</label>
+                        <textarea class="form-control" id="answer" rows="5" required><%= flashcard.answer %></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label for="category" class="form-label">Category</label>
+                        <input type="text" class="form-control" id="category" value="<%= flashcard.category || '' %>">
+                    </div>
+                    <div class="mb-3">
+                        <label for="difficulty" class="form-label">Difficulty</label>
+                        <select class="form-control" id="difficulty">
+                            <option value="easy" <%= flashcard.difficulty === 'easy' ? 'selected' : '' %>>Easy</option>
+                            <option value="medium" <%= flashcard.difficulty === 'medium' ? 'selected' : '' %>>Medium</option>
+                            <option value="hard" <%= flashcard.difficulty === 'hard' ? 'selected' : '' %>>Hard</option>
+                        </select>
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="mastered" <%= flashcard.mastered ? 'checked' : '' %>>
+                        <label class="form-check-label" for="mastered">Mastered</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Update Flashcard</button>
+                    <a href="/flashcards" class="btn btn-secondary">Cancel</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.getElementById('editFlashcardForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    const flashcardData = {
+        question: document.getElementById('question').value,
+        answer: document.getElementById('answer').value,
+        category: document.getElementById('category').value,
+        difficulty: document.getElementById('difficulty').value,
+        mastered: document.getElementById('mastered').checked
+    };
+    
+    try {
+        const response = await fetch('/api/flashcards/<%= flashcard._id %>', {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(flashcardData)
+        });
+        
+        const data = await response.json();
+        
+        if (response.ok) {
+            window.location.href = '/flashcards';
+        } else {
+            alert(data.message);
+        }
+    } catch (error) {
+        alert('Failed to update flashcard');
+    }
+});
+</script>
+` }) %>

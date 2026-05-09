@@ -1,0 +1,158 @@
+{
+  "categories": [
+    {
+      "id": "greetings",
+      "name": "Greetings",
+      "words": [
+        { "word": "Hello", "meaning": "Xin chào", "example": "Hello, how are you?", "difficulty": "easy" },
+        { "word": "Goodbye", "meaning": "Tạm biệt", "example": "Goodbye, see you later!", "difficulty": "easy" },
+        { "word": "Thank you", "meaning": "Cảm ơn", "example": "Thank you for your help.", "difficulty": "easy" },
+        { "word": "Sorry", "meaning": "Xin lỗi", "example": "I'm sorry, I'm late.", "difficulty": "easy" },
+        { "word": "Please", "meaning": "Làm ơn", "example": "Please open the door.", "difficulty": "easy" },
+        { "word": "Welcome", "meaning": "Chào mừng", "example": "Welcome to our home!", "difficulty": "easy" },
+        { "word": "Excuse me", "meaning": "Xin lỗi (làm phiền)", "example": "Excuse me, where is the station?", "difficulty": "medium" },
+        { "word": "Nice to meet you", "meaning": "Rất vui được gặp bạn", "example": "Nice to meet you, I'm John.", "difficulty": "easy" },
+        { "word": "How are you?", "meaning": "Bạn khỏe không?", "example": "How are you today?", "difficulty": "easy" },
+        { "word": "I'm fine", "meaning": "Tôi khỏe", "example": "I'm fine, thanks.", "difficulty": "easy" },
+        { "word": "Good morning", "meaning": "Chào buổi sáng", "example": "Good morning, teacher!", "difficulty": "easy" },
+        { "word": "Good afternoon", "meaning": "Chào buổi chiều", "example": "Good afternoon, everyone.", "difficulty": "easy" },
+        { "word": "Good evening", "meaning": "Chào buổi tối", "example": "Good evening, sir.", "difficulty": "easy" },
+        { "word": "Good night", "meaning": "Chúc ngủ ngon", "example": "Good night, sleep well.", "difficulty": "easy" },
+        { "word": "See you later", "meaning": "Hẹn gặp lại", "example": "See you later, alligator!", "difficulty": "easy" },
+        { "word": "Take care", "meaning": "Bảo trọng", "example": "Take care of yourself.", "difficulty": "medium" },
+        { "word": "Have a nice day", "meaning": "Chúc một ngày tốt lành", "example": "Have a nice day!", "difficulty": "medium" },
+        { "word": "Pleased to meet you", "meaning": "Hân hạnh được gặp bạn", "example": "Pleased to meet you too.", "difficulty": "medium" }
+      ]
+    },
+    {
+      "id": "daily",
+      "name": "Daily Life",
+      "words": [
+        { "word": "Wake up", "meaning": "Thức dậy", "example": "I wake up at 6 AM.", "difficulty": "easy" },
+        { "word": "Breakfast", "meaning": "Bữa sáng", "example": "I eat breakfast at 7 AM.", "difficulty": "easy" },
+        { "word": "Lunch", "meaning": "Bữa trưa", "example": "Let's have lunch together.", "difficulty": "easy" },
+        { "word": "Dinner", "meaning": "Bữa tối", "example": "Dinner is ready.", "difficulty": "easy" },
+        { "word": "Work", "meaning": "Làm việc", "example": "I go to work by car.", "difficulty": "easy" },
+        { "word": "Home", "meaning": "Nhà", "example": "I stay at home today.", "difficulty": "easy" },
+        { "word": "Sleep", "meaning": "Ngủ", "example": "I sleep early.", "difficulty": "easy" },
+        { "word": "Shower", "meaning": "Tắm", "example": "I take a shower every morning.", "difficulty": "easy" },
+        { "word": "Get dressed", "meaning": "Mặc quần áo", "example": "I get dressed quickly.", "difficulty": "medium" },
+        { "word": "Commute", "meaning": "Đi làm", "example": "I commute by bus.", "difficulty": "medium" },
+        { "word": "Cook", "meaning": "Nấu ăn", "example": "I cook dinner for my family.", "difficulty": "medium" },
+        { "word": "Clean", "meaning": "Lau dọn", "example": "I clean the house on weekends.", "difficulty": "medium" },
+        { "word": "Laundry", "meaning": "Giặt giũ", "example": "Do the laundry every Sunday.", "difficulty": "medium" },
+        { "word": "Relax", "meaning": "Thư giãn", "example": "I relax by watching TV.", "difficulty": "easy" },
+        { "word": "Exercise", "meaning": "Tập thể dục", "example": "Exercise is good for health.", "difficulty": "medium" },
+        { "word": "Read", "meaning": "Đọc sách", "example": "I read a book before bed.", "difficulty": "easy" },
+        { "word": "Watch TV", "meaning": "Xem tivi", "example": "I watch TV after work.", "difficulty": "easy" },
+        { "word": "Go out", "meaning": "Ra ngoài", "example": "Let's go out for a walk.", "difficulty": "easy" },
+        { "word": "Brush teeth", "meaning": "Đánh răng", "example": "Brush your teeth twice a day.", "difficulty": "easy" },
+        { "word": "Take a nap", "meaning": "Ngủ trưa", "example": "I often take a nap after lunch.", "difficulty": "medium" }
+      ]
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "words": [
+        { "word": "Airport", "meaning": "Sân bay", "example": "The airport is crowded.", "difficulty": "easy" },
+        { "word": "Hotel", "meaning": "Khách sạn", "example": "We booked a hotel room.", "difficulty": "easy" },
+        { "word": "Ticket", "meaning": "Vé", "example": "I bought a plane ticket.", "difficulty": "easy" },
+        { "word": "Passport", "meaning": "Hộ chiếu", "example": "Don't forget your passport.", "difficulty": "medium" },
+        { "word": "Luggage", "meaning": "Hành lý", "example": "My luggage is heavy.", "difficulty": "medium" },
+        { "word": "Flight", "meaning": "Chuyến bay", "example": "The flight is delayed.", "difficulty": "medium" },
+        { "word": "Destination", "meaning": "Điểm đến", "example": "Our destination is Paris.", "difficulty": "hard" },
+        { "word": "Souvenir", "meaning": "Quà lưu niệm", "example": "I bought a souvenir.", "difficulty": "medium" },
+        { "word": "Tourist", "meaning": "Du khách", "example": "The city is full of tourists.", "difficulty": "medium" },
+        { "word": "Map", "meaning": "Bản đồ", "example": "I need a map.", "difficulty": "easy" },
+        { "word": "Backpack", "meaning": "Ba lô", "example": "I carry a backpack.", "difficulty": "easy" },
+        { "word": "Itinerary", "meaning": "Hành trình", "example": "Our itinerary is full.", "difficulty": "hard" },
+        { "word": "Reservation", "meaning": "Đặt chỗ", "example": "I have a reservation.", "difficulty": "medium" },
+        { "word": "Visa", "meaning": "Thị thực", "example": "You need a visa for that country.", "difficulty": "hard" },
+        { "word": "Boarding pass", "meaning": "Thẻ lên máy bay", "example": "Show your boarding pass.", "difficulty": "hard" },
+        { "word": "Layover", "meaning": "Quá cảnh", "example": "We have a layover in Dubai.", "difficulty": "hard" },
+        { "word": "Cruise", "meaning": "Du thuyền", "example": "We went on a cruise.", "difficulty": "hard" },
+        { "word": "Adventure", "meaning": "Cuộc phiêu lưu", "example": "What an adventure!", "difficulty": "hard" }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "words": [
+        { "word": "Meeting", "meaning": "Cuộc họp", "example": "We have a meeting at 10 AM.", "difficulty": "easy" },
+        { "word": "Deadline", "meaning": "Hạn chót", "example": "The deadline is Friday.", "difficulty": "medium" },
+        { "word": "Budget", "meaning": "Ngân sách", "example": "Stay within budget.", "difficulty": "medium" },
+        { "word": "Project", "meaning": "Dự án", "example": "We start a new project.", "difficulty": "easy" },
+        { "word": "Client", "meaning": "Khách hàng", "example": "The client is happy.", "difficulty": "medium" },
+        { "word": "Negotiate", "meaning": "Thương lượng", "example": "We need to negotiate.", "difficulty": "hard" },
+        { "word": "Contract", "meaning": "Hợp đồng", "example": "Sign the contract.", "difficulty": "hard" },
+        { "word": "Invoice", "meaning": "Hóa đơn", "example": "Send the invoice.", "difficulty": "hard" },
+        { "word": "Profit", "meaning": "Lợi nhuận", "example": "Profit increased.", "difficulty": "hard" },
+        { "word": "Strategy", "meaning": "Chiến lược", "example": "We need a new strategy.", "difficulty": "hard" },
+        { "word": "Conference", "meaning": "Hội nghị", "example": "I attended a conference.", "difficulty": "hard" },
+        { "word": "Investment", "meaning": "Đầu tư", "example": "Investment is risky.", "difficulty": "hard" },
+        { "word": "Stakeholder", "meaning": "Bên liên quan", "example": "Stakeholders are important.", "difficulty": "hard" },
+        { "word": "Collaboration", "meaning": "Hợp tác", "example": "Collaboration leads to success.", "difficulty": "hard" },
+        { "word": "Quarter", "meaning": "Quý", "example": "Sales this quarter are good.", "difficulty": "medium" }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "words": [
+        { "word": "Computer", "meaning": "Máy tính", "example": "My computer is fast.", "difficulty": "easy" },
+        { "word": "Internet", "meaning": "Internet", "example": "The internet is down.", "difficulty": "easy" },
+        { "word": "Software", "meaning": "Phần mềm", "example": "Install the software.", "difficulty": "medium" },
+        { "word": "Hardware", "meaning": "Phần cứng", "example": "Hardware is expensive.", "difficulty": "medium" },
+        { "word": "Database", "meaning": "Cơ sở dữ liệu", "example": "Store data in a database.", "difficulty": "hard" },
+        { "word": "Algorithm", "meaning": "Thuật toán", "example": "This algorithm is efficient.", "difficulty": "hard" },
+        { "word": "Network", "meaning": "Mạng", "example": "The network is secure.", "difficulty": "medium" },
+        { "word": "Cloud", "meaning": "Đám mây", "example": "Data is stored in the cloud.", "difficulty": "medium" },
+        { "word": "Security", "meaning": "Bảo mật", "example": "Security is important.", "difficulty": "hard" },
+        { "word": "Application", "meaning": "Ứng dụng", "example": "This application is useful.", "difficulty": "medium" },
+        { "word": "AI", "meaning": "Trí tuệ nhân tạo", "example": "AI is changing the world.", "difficulty": "hard" },
+        { "word": "Machine learning", "meaning": "Học máy", "example": "Machine learning is a subset of AI.", "difficulty": "hard" },
+        { "word": "Blockchain", "meaning": "Chuỗi khối", "example": "Blockchain technology is secure.", "difficulty": "hard" },
+        { "word": "Data science", "meaning": "Khoa học dữ liệu", "example": "Data science is a hot field.", "difficulty": "hard" }
+      ]
+    },
+    {
+      "id": "ielts",
+      "name": "IELTS",
+      "words": [
+        { "word": "Analyze", "meaning": "Phân tích", "example": "Analyze the data.", "difficulty": "hard" },
+        { "word": "Significant", "meaning": "Đáng kể", "example": "A significant change.", "difficulty": "hard" },
+        { "word": "Consequence", "meaning": "Hậu quả", "example": "Consider the consequences.", "difficulty": "hard" },
+        { "word": "Environment", "meaning": "Môi trường", "example": "Protect the environment.", "difficulty": "medium" },
+        { "word": "Global", "meaning": "Toàn cầu", "example": "Global warming.", "difficulty": "medium" },
+        { "word": "Innovation", "meaning": "Đổi mới", "example": "Technological innovation.", "difficulty": "hard" },
+        { "word": "Sustainable", "meaning": "Bền vững", "example": "Sustainable development.", "difficulty": "hard" },
+        { "word": "Diverse", "meaning": "Đa dạng", "example": "A diverse culture.", "difficulty": "hard" },
+        { "word": "Adapt", "meaning": "Thích nghi", "example": "Adapt to changes.", "difficulty": "hard" },
+        { "word": "Challenge", "meaning": "Thách thức", "example": "Face the challenge.", "difficulty": "hard" },
+        { "word": "Economic", "meaning": "Kinh tế", "example": "Economic growth.", "difficulty": "hard" },
+        { "word": "Society", "meaning": "Xã hội", "example": "Modern society.", "difficulty": "medium" },
+        { "word": "Urbanization", "meaning": "Đô thị hóa", "example": "Rapid urbanization.", "difficulty": "hard" },
+        { "word": "Phenomenon", "meaning": "Hiện tượng", "example": "A natural phenomenon.", "difficulty": "hard" }
+      ]
+    },
+    {
+      "id": "academic",
+      "name": "Academic",
+      "words": [
+        { "word": "Research", "meaning": "Nghiên cứu", "example": "Conduct research.", "difficulty": "hard" },
+        { "word": "Theory", "meaning": "Lý thuyết", "example": "The theory is complex.", "difficulty": "hard" },
+        { "word": "Hypothesis", "meaning": "Giả thuyết", "example": "Test the hypothesis.", "difficulty": "hard" },
+        { "word": "Methodology", "meaning": "Phương pháp luận", "example": "Explain the methodology.", "difficulty": "hard" },
+        { "word": "Analysis", "meaning": "Phân tích", "example": "Data analysis.", "difficulty": "hard" },
+        { "word": "Conclusion", "meaning": "Kết luận", "example": "Draw a conclusion.", "difficulty": "hard" },
+        { "word": "Citation", "meaning": "Trích dẫn", "example": "Add a citation.", "difficulty": "hard" },
+        { "word": "Peer review", "meaning": "Bình duyệt", "example": "Peer review process.", "difficulty": "hard" },
+        { "word": "Thesis", "meaning": "Luận văn", "example": "Write a thesis.", "difficulty": "hard" },
+        { "word": "Lecture", "meaning": "Bài giảng", "example": "Attend a lecture.", "difficulty": "medium" },
+        { "word": "Seminar", "meaning": "Hội thảo", "example": "I attended a seminar.", "difficulty": "medium" },
+        { "word": "Assignment", "meaning": "Bài tập", "example": "Finish the assignment.", "difficulty": "medium" },
+        { "word": "Plagiarism", "meaning": "Đạo văn", "example": "Plagiarism is not allowed.", "difficulty": "hard" }
+      ]
+    }
+  ]
+}
